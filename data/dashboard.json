@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-27T18:48:24+00:00",
+ "gerado_em": "2026-11-28T17:29:31+00:00",
  "catalogo": {
   "cartas": 42681,
   "sets": 570,
@@ -61,21 +61,21 @@
   ]
  },
  "precos": {
-  "linhas": 361838,
-  "cartas_com_preco": 20917,
+  "linhas": 360692,
+  "cartas_com_preco": 20902,
   "intl_alvo": 24021,
   "intl_consultadas": 24021,
   "por_kind": {
-   "derived": 36615,
-   "listing": 149401,
-   "sold": 175822
+   "derived": 36613,
+   "listing": 148324,
+   "sold": 175755
   },
   "por_fonte": {
-   "cardmarket": 20273,
-   "tcgplayer": 19786
+   "cardmarket": 20263,
+   "tcgplayer": 19765
   },
-  "falhas_coleta": 30,
-  "ultima_coleta": "2026-11-27T18:47:27+00:00",
+  "falhas_coleta": 40,
+  "ultima_coleta": "2026-11-28T17:28:58+00:00",
   "mais_caras": [
    {
     "card_id": "ex13-103",
@@ -89,13 +89,6 @@
     "nome": "Mudkip",
     "set": "ex5.5",
     "valor": 8500.0,
-    "moeda": "EUR"
-   },
-   {
-    "card_id": "ecard3-146",
-    "nome": "Charizard",
-    "set": "ecard3",
-    "valor": 8149.98,
     "moeda": "EUR"
    },
    {
@@ -127,6 +120,20 @@
     "moeda": "EUR"
    },
    {
+    "card_id": "ecard3-146",
+    "nome": "Charizard",
+    "set": "ecard3",
+    "valor": 5269.77,
+    "moeda": "EUR"
+   },
+   {
+    "card_id": "sm9-170",
+    "nome": "Latias & Latios GX",
+    "set": "sm9",
+    "valor": 4699.75,
+    "moeda": "USD"
+   },
+   {
     "card_id": "ecard2-149",
     "nome": "Lugia",
     "set": "ecard2",
@@ -153,13 +160,6 @@
     "set": "ecard3",
     "valor": 3930.0,
     "moeda": "EUR"
-   },
-   {
-    "card_id": "sm9-170",
-    "nome": "Latias & Latios GX",
-    "set": "sm9",
-    "valor": 3857.8,
-    "moeda": "USD"
    }
   ]
  }
