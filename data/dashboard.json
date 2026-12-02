@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30T22:00:36+00:00",
+ "gerado_em": "2026-12-02T06:35:01+00:00",
  "catalogo": {
   "cartas": 42681,
   "sets": 570,
@@ -61,21 +61,21 @@
   ]
  },
  "precos": {
-  "linhas": 359983,
-  "cartas_com_preco": 20942,
+  "linhas": 359290,
+  "cartas_com_preco": 20932,
   "intl_alvo": 24021,
   "intl_consultadas": 24021,
   "por_kind": {
-   "derived": 36676,
-   "listing": 147232,
-   "sold": 176075
+   "derived": 36656,
+   "listing": 146678,
+   "sold": 175956
   },
   "por_fonte": {
-   "cardmarket": 20303,
-   "tcgplayer": 19807
+   "cardmarket": 20293,
+   "tcgplayer": 19799
   },
-  "falhas_coleta": 0,
-  "ultima_coleta": "2026-11-30T21:59:41+00:00",
+  "falhas_coleta": 10,
+  "ultima_coleta": "2026-12-02T06:34:05+00:00",
   "mais_caras": [
    {
     "card_id": "ex13-103",
@@ -127,13 +127,6 @@
     "moeda": "EUR"
    },
    {
-    "card_id": "sm9-170",
-    "nome": "Latias & Latios GX",
-    "set": "sm9",
-    "valor": 4699.75,
-    "moeda": "USD"
-   },
-   {
     "card_id": "ecard2-149",
     "nome": "Lugia",
     "set": "ecard2",
@@ -144,14 +137,14 @@
     "card_id": "30th-R",
     "nome": "Mew",
     "set": "30th",
-    "valor": 4316.56,
+    "valor": 4229.67,
     "moeda": "USD"
    },
    {
     "card_id": "30th-B",
     "nome": "Mew",
     "set": "30th",
-    "valor": 3984.49,
+    "valor": 3944.23,
     "moeda": "USD"
    },
    {
@@ -160,6 +153,13 @@
     "set": "ecard3",
     "valor": 3930.0,
     "moeda": "EUR"
+   },
+   {
+    "card_id": "sm9-170",
+    "nome": "Latias & Latios GX",
+    "set": "sm9",
+    "valor": 3927.8,
+    "moeda": "USD"
    }
   ]
  }
