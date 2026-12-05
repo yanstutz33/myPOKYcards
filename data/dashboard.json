@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04T17:45:41+00:00",
+ "gerado_em": "2026-12-05T17:53:19+00:00",
  "catalogo": {
   "cartas": 42681,
   "sets": 570,
@@ -61,21 +61,21 @@
   ]
  },
  "precos": {
-  "linhas": 361479,
-  "cartas_com_preco": 20981,
+  "linhas": 362445,
+  "cartas_com_preco": 20941,
   "intl_alvo": 24021,
   "intl_consultadas": 24021,
   "por_kind": {
-   "derived": 36752,
-   "listing": 148379,
-   "sold": 176348
+   "derived": 36678,
+   "listing": 149794,
+   "sold": 175973
   },
   "por_fonte": {
-   "cardmarket": 20354,
-   "tcgplayer": 19849
+   "cardmarket": 20314,
+   "tcgplayer": 19809
   },
-  "falhas_coleta": 0,
-  "ultima_coleta": "2026-12-04T17:44:42+00:00",
+  "falhas_coleta": 40,
+  "ultima_coleta": "2026-12-05T17:52:42+00:00",
   "mais_caras": [
    {
     "card_id": "ex13-103",
@@ -155,10 +155,10 @@
     "moeda": "EUR"
    },
    {
-    "card_id": "ecard3-10",
-    "nome": "Gengar",
-    "set": "ecard3",
-    "valor": 3779.18,
+    "card_id": "lc-5",
+    "nome": "Dark Dragonite",
+    "set": "lc",
+    "valor": 3800.0,
     "moeda": "EUR"
    }
   ]
