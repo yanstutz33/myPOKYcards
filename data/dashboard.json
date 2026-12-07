@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T17:46:24+00:00",
+ "gerado_em": "2026-12-07T22:30:47+00:00",
  "catalogo": {
   "cartas": 42681,
   "sets": 570,
@@ -61,21 +61,21 @@
   ]
  },
  "precos": {
-  "linhas": 363280,
-  "cartas_com_preco": 20971,
+  "linhas": 361940,
+  "cartas_com_preco": 20922,
   "intl_alvo": 24021,
   "intl_consultadas": 24021,
   "por_kind": {
-   "derived": 36732,
-   "listing": 150328,
-   "sold": 176220
+   "derived": 36677,
+   "listing": 149392,
+   "sold": 175871
   },
   "por_fonte": {
-   "cardmarket": 20344,
-   "tcgplayer": 19839
+   "cardmarket": 20303,
+   "tcgplayer": 19790
   },
-  "falhas_coleta": 30,
-  "ultima_coleta": "2026-12-06T17:45:27+00:00",
+  "falhas_coleta": 60,
+  "ultima_coleta": "2026-12-07T22:29:51+00:00",
   "mais_caras": [
    {
     "card_id": "ex13-103",
@@ -134,10 +134,17 @@
     "moeda": "USD"
    },
    {
+    "card_id": "ecard2-149",
+    "nome": "Lugia",
+    "set": "ecard2",
+    "valor": 4500.0,
+    "moeda": "USD"
+   },
+   {
     "card_id": "30th-R",
     "nome": "Mew",
     "set": "30th",
-    "valor": 4188.15,
+    "valor": 4180.69,
     "moeda": "USD"
    },
    {
@@ -146,13 +153,6 @@
     "set": "30th",
     "valor": 4121.87,
     "moeda": "USD"
-   },
-   {
-    "card_id": "ecard3-32",
-    "nome": "Umbreon",
-    "set": "ecard3",
-    "valor": 3930.0,
-    "moeda": "EUR"
    },
    {
     "card_id": "lc-64",
