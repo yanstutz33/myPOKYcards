@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T23:58:19+00:00",
+ "gerado_em": "2026-12-11T02:26:59+00:00",
  "catalogo": {
   "cartas": 42681,
   "sets": 570,
@@ -61,21 +61,21 @@
   ]
  },
  "precos": {
-  "linhas": 361714,
-  "cartas_com_preco": 20982,
+  "linhas": 361291,
+  "cartas_com_preco": 20983,
   "intl_alvo": 24021,
   "intl_consultadas": 24021,
   "por_kind": {
    "derived": 36754,
-   "listing": 148734,
-   "sold": 176226
+   "listing": 148312,
+   "sold": 176225
   },
   "por_fonte": {
    "cardmarket": 20355,
-   "tcgplayer": 19851
+   "tcgplayer": 19852
   },
   "falhas_coleta": 0,
-  "ultima_coleta": "2026-12-09T23:57:31+00:00",
+  "ultima_coleta": "2026-12-11T02:26:00+00:00",
   "mais_caras": [
    {
     "card_id": "ex13-103",
@@ -151,7 +151,7 @@
     "card_id": "30th-B",
     "nome": "Mew",
     "set": "30th",
-    "valor": 4121.87,
+    "valor": 3920.1,
     "moeda": "USD"
    },
    {
