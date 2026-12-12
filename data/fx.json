@@ -1,21 +1,21 @@
 {
  "fonte": "PTAX / Banco Central do Brasil",
  "aviso": "Conversão, não preço do mercado brasileiro. O mercado nacional tem liquidez, imposto e frete próprios.",
- "buscado_em": "2026-12-11T02:26:54+00:00",
+ "buscado_em": "2026-12-12T02:08:38+00:00",
  "taxas": {
   "USD": {
-   "taxa": 5.7344,
-   "em": "2026-12-10 13:06:31",
+   "taxa": 5.7407,
+   "em": "2026-12-11 13:09:20",
    "unidade": "1 USD"
   },
   "EUR": {
-   "taxa": 6.1834,
-   "em": "2026-12-10 13:06:31",
+   "taxa": 6.1919,
+   "em": "2026-12-11 13:09:20",
    "unidade": "1 EUR"
   },
   "JPY": {
-   "taxa": 0.03547,
-   "em": "2026-12-10 13:06:31",
+   "taxa": 0.0356,
+   "em": "2026-12-11 13:09:20",
    "unidade": "1 JPY"
   }
  }
