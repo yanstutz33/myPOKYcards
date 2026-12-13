@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T02:08:41+00:00",
+ "gerado_em": "2026-12-13T01:00:16+00:00",
  "catalogo": {
   "cartas": 42681,
   "sets": 570,
@@ -61,21 +61,21 @@
   ]
  },
  "precos": {
-  "linhas": 361354,
-  "cartas_com_preco": 20983,
+  "linhas": 361644,
+  "cartas_com_preco": 20984,
   "intl_alvo": 24021,
   "intl_consultadas": 24021,
   "por_kind": {
    "derived": 36754,
-   "listing": 148368,
+   "listing": 148658,
    "sold": 176232
   },
   "por_fonte": {
    "cardmarket": 20355,
-   "tcgplayer": 19853
+   "tcgplayer": 19854
   },
   "falhas_coleta": 0,
-  "ultima_coleta": "2026-12-12T02:08:05+00:00",
+  "ultima_coleta": "2026-12-13T00:59:24+00:00",
   "mais_caras": [
    {
     "card_id": "ex13-103",
@@ -89,6 +89,13 @@
     "nome": "Mudkip",
     "set": "ex5.5",
     "valor": 8500.0,
+    "moeda": "EUR"
+   },
+   {
+    "card_id": "ex6-109",
+    "nome": "Gyarados ex",
+    "set": "ex6",
+    "valor": 6000.0,
     "moeda": "EUR"
    },
    {
@@ -134,10 +141,10 @@
     "moeda": "USD"
    },
    {
-    "card_id": "30th-R",
-    "nome": "Mew",
-    "set": "30th",
-    "valor": 4180.69,
+    "card_id": "ex7-108",
+    "nome": "Torchic ☆",
+    "set": "ex7",
+    "valor": 4500.0,
     "moeda": "USD"
    },
    {
@@ -148,18 +155,11 @@
     "moeda": "USD"
    },
    {
-    "card_id": "30th-B",
+    "card_id": "30th-R",
     "nome": "Mew",
     "set": "30th",
-    "valor": 3920.1,
+    "valor": 4106.9,
     "moeda": "USD"
-   },
-   {
-    "card_id": "lc-64",
-    "nome": "Snorlax",
-    "set": "lc",
-    "valor": 3900.0,
-    "moeda": "EUR"
    }
   ]
  }
