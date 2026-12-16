@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T04:14:58+00:00",
+ "gerado_em": "2026-12-16T19:25:47+00:00",
  "catalogo": {
   "cartas": 42818,
   "sets": 570,
@@ -61,21 +61,21 @@
   ]
  },
  "precos": {
-  "linhas": 360833,
-  "cartas_com_preco": 20984,
+  "linhas": 360348,
+  "cartas_com_preco": 20981,
   "intl_alvo": 24021,
   "intl_consultadas": 24021,
   "por_kind": {
    "derived": 36754,
-   "listing": 147873,
-   "sold": 176206
+   "listing": 147408,
+   "sold": 176186
   },
   "por_fonte": {
    "cardmarket": 20355,
-   "tcgplayer": 19855
+   "tcgplayer": 19851
   },
   "falhas_coleta": 0,
-  "ultima_coleta": "2026-12-16T04:14:21+00:00",
+  "ultima_coleta": "2026-12-16T19:24:43+00:00",
   "mais_caras": [
    {
     "card_id": "ex13-103",
@@ -141,13 +141,6 @@
     "moeda": "USD"
    },
    {
-    "card_id": "ex7-108",
-    "nome": "Torchic ☆",
-    "set": "ex7",
-    "valor": 4500.0,
-    "moeda": "USD"
-   },
-   {
     "card_id": "sm9-170",
     "nome": "Latias & Latios GX",
     "set": "sm9",
@@ -158,8 +151,15 @@
     "card_id": "30th-R",
     "nome": "Mew",
     "set": "30th",
-    "valor": 4014.74,
+    "valor": 3961.33,
     "moeda": "USD"
+   },
+   {
+    "card_id": "lc-64",
+    "nome": "Snorlax",
+    "set": "lc",
+    "valor": 3900.0,
+    "moeda": "EUR"
    }
   ]
  }
