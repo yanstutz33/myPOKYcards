@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-12-15T06:24:32+00:00",
+ "gerado_em": "2026-12-16T04:14:58+00:00",
  "catalogo": {
-  "cartas": 42681,
+  "cartas": 42818,
   "sets": 570,
   "cartas_por_regiao": {
-   "asia": 18660,
+   "asia": 18797,
    "intl": 24021
   },
   "sets_por_regiao": {
@@ -22,7 +22,7 @@
    },
    {
     "lang": "ja",
-    "cartas": 13803
+    "cartas": 14163
    },
    {
     "lang": "zh-tw",
@@ -61,21 +61,21 @@
   ]
  },
  "precos": {
-  "linhas": 361523,
+  "linhas": 360833,
   "cartas_com_preco": 20984,
   "intl_alvo": 24021,
   "intl_consultadas": 24021,
   "por_kind": {
    "derived": 36754,
-   "listing": 148535,
-   "sold": 176234
+   "listing": 147873,
+   "sold": 176206
   },
   "por_fonte": {
    "cardmarket": 20355,
-   "tcgplayer": 19854
+   "tcgplayer": 19855
   },
   "falhas_coleta": 0,
-  "ultima_coleta": "2026-12-15T06:23:40+00:00",
+  "ultima_coleta": "2026-12-16T04:14:21+00:00",
   "mais_caras": [
    {
     "card_id": "ex13-103",
@@ -130,7 +130,7 @@
     "card_id": "ecard3-146",
     "nome": "Charizard",
     "set": "ecard3",
-    "valor": 5269.77,
+    "valor": 5553.11,
     "moeda": "EUR"
    },
    {
@@ -158,7 +158,7 @@
     "card_id": "30th-R",
     "nome": "Mew",
     "set": "30th",
-    "valor": 4106.9,
+    "valor": 4014.74,
     "moeda": "USD"
    }
   ]
