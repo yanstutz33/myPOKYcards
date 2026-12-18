@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17T15:45:04+00:00",
+ "gerado_em": "2026-12-18T15:38:32+00:00",
  "catalogo": {
   "cartas": 42818,
   "sets": 570,
@@ -61,21 +61,21 @@
   ]
  },
  "precos": {
-  "linhas": 361164,
+  "linhas": 361713,
   "cartas_com_preco": 20979,
   "intl_alvo": 24021,
   "intl_consultadas": 24021,
   "por_kind": {
    "derived": 36755,
-   "listing": 148232,
-   "sold": 176177
+   "listing": 148786,
+   "sold": 176172
   },
   "por_fonte": {
    "cardmarket": 20355,
    "tcgplayer": 19849
   },
   "falhas_coleta": 0,
-  "ultima_coleta": "2026-12-17T15:44:27+00:00",
+  "ultima_coleta": "2026-12-18T15:37:41+00:00",
   "mais_caras": [
    {
     "card_id": "ex13-103",
@@ -85,24 +85,10 @@
     "moeda": "USD"
    },
    {
-    "card_id": "sv08.5-161",
-    "nome": "Umbreon ex",
-    "set": "sv08.5",
-    "valor": 9099.99,
-    "moeda": "EUR"
-   },
-   {
     "card_id": "ex5.5-4",
     "nome": "Mudkip",
     "set": "ex5.5",
     "valor": 8500.0,
-    "moeda": "EUR"
-   },
-   {
-    "card_id": "ex6-109",
-    "nome": "Gyarados ex",
-    "set": "ex6",
-    "valor": 6000.0,
     "moeda": "EUR"
    },
    {
@@ -160,6 +146,20 @@
     "set": "sm9",
     "valor": 4141.06,
     "moeda": "USD"
+   },
+   {
+    "card_id": "lc-64",
+    "nome": "Snorlax",
+    "set": "lc",
+    "valor": 3900.0,
+    "moeda": "EUR"
+   },
+   {
+    "card_id": "ecard3-10",
+    "nome": "Gengar",
+    "set": "ecard3",
+    "valor": 3857.96,
+    "moeda": "EUR"
    }
   ]
  }
