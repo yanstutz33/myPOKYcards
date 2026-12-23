@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T16:39:41+00:00",
+ "gerado_em": "2026-12-23T16:34:11+00:00",
  "catalogo": {
   "cartas": 42818,
   "sets": 570,
@@ -61,29 +61,22 @@
   ]
  },
  "precos": {
-  "linhas": 360315,
-  "cartas_com_preco": 20982,
+  "linhas": 360513,
+  "cartas_com_preco": 20979,
   "intl_alvo": 24021,
   "intl_consultadas": 24021,
   "por_kind": {
    "derived": 36756,
-   "listing": 147424,
-   "sold": 176135
+   "listing": 147620,
+   "sold": 176137
   },
   "por_fonte": {
    "cardmarket": 20355,
-   "tcgplayer": 19851
+   "tcgplayer": 19848
   },
   "falhas_coleta": 0,
-  "ultima_coleta": "2026-12-22T16:38:49+00:00",
+  "ultima_coleta": "2026-12-23T16:33:06+00:00",
   "mais_caras": [
-   {
-    "card_id": "ex13-103",
-    "nome": "Mewtwo Star",
-    "set": "ex13",
-    "valor": 9200.0,
-    "moeda": "USD"
-   },
    {
     "card_id": "ex5.5-4",
     "nome": "Mudkip",
@@ -137,7 +130,7 @@
     "card_id": "ecard3-146",
     "nome": "Charizard",
     "set": "ecard3",
-    "valor": 5553.11,
+    "valor": 5580.88,
     "moeda": "EUR"
    },
    {
@@ -160,6 +153,13 @@
     "set": "30th",
     "valor": 3974.88,
     "moeda": "USD"
+   },
+   {
+    "card_id": "lc-64",
+    "nome": "Snorlax",
+    "set": "lc",
+    "valor": 3900.0,
+    "moeda": "EUR"
    }
   ]
  }
