@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T16:16:31+00:00",
+ "gerado_em": "2026-12-25T16:24:11+00:00",
  "catalogo": {
   "cartas": 42818,
   "sets": 570,
@@ -61,22 +61,29 @@
   ]
  },
  "precos": {
-  "linhas": 360344,
-  "cartas_com_preco": 20980,
+  "linhas": 361048,
+  "cartas_com_preco": 20983,
   "intl_alvo": 24021,
   "intl_consultadas": 24021,
   "por_kind": {
    "derived": 36756,
-   "listing": 147488,
-   "sold": 176100
+   "listing": 148176,
+   "sold": 176116
   },
   "por_fonte": {
    "cardmarket": 20355,
-   "tcgplayer": 19846
+   "tcgplayer": 19853
   },
   "falhas_coleta": 0,
-  "ultima_coleta": "2026-12-24T16:15:35+00:00",
+  "ultima_coleta": "2026-12-25T16:23:16+00:00",
   "mais_caras": [
+   {
+    "card_id": "ex13-103",
+    "nome": "Mewtwo Star",
+    "set": "ex13",
+    "valor": 9200.0,
+    "moeda": "USD"
+   },
    {
     "card_id": "ex5.5-4",
     "nome": "Mudkip",
@@ -152,13 +159,6 @@
     "nome": "Lugia",
     "set": "ecard2",
     "valor": 4500.0,
-    "moeda": "USD"
-   },
-   {
-    "card_id": "30th-B",
-    "nome": "Mew",
-    "set": "30th",
-    "valor": 3913.44,
     "moeda": "USD"
    }
   ]
