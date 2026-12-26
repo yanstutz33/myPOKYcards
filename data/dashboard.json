@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T16:24:11+00:00",
+ "gerado_em": "2026-12-26T15:36:40+00:00",
  "catalogo": {
   "cartas": 42818,
   "sets": 570,
@@ -61,21 +61,21 @@
   ]
  },
  "precos": {
-  "linhas": 361048,
+  "linhas": 360362,
   "cartas_com_preco": 20983,
   "intl_alvo": 24021,
   "intl_consultadas": 24021,
   "por_kind": {
    "derived": 36756,
-   "listing": 148176,
-   "sold": 176116
+   "listing": 147494,
+   "sold": 176112
   },
   "por_fonte": {
    "cardmarket": 20355,
    "tcgplayer": 19853
   },
   "falhas_coleta": 0,
-  "ultima_coleta": "2026-12-25T16:23:16+00:00",
+  "ultima_coleta": "2026-12-26T15:35:46+00:00",
   "mais_caras": [
    {
     "card_id": "ex13-103",
@@ -89,13 +89,6 @@
     "nome": "Mudkip",
     "set": "ex5.5",
     "valor": 8500.0,
-    "moeda": "EUR"
-   },
-   {
-    "card_id": "sm9-170",
-    "nome": "Latias & Latios GX",
-    "set": "sm9",
-    "valor": 7850.0,
     "moeda": "EUR"
    },
    {
@@ -152,6 +145,13 @@
     "nome": "Gengar ex",
     "set": "ex6",
     "valor": 5499.99,
+    "moeda": "USD"
+   },
+   {
+    "card_id": "sm9-170",
+    "nome": "Latias & Latios GX",
+    "set": "sm9",
+    "valor": 4766.24,
     "moeda": "USD"
    },
    {
