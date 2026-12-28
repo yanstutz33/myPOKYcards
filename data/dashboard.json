@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T16:04:44+00:00",
+ "gerado_em": "2026-12-28T19:56:16+00:00",
  "catalogo": {
   "cartas": 42818,
   "sets": 570,
@@ -61,29 +61,22 @@
   ]
  },
  "precos": {
-  "linhas": 359894,
-  "cartas_com_preco": 20983,
+  "linhas": 359380,
+  "cartas_com_preco": 20980,
   "intl_alvo": 24021,
   "intl_consultadas": 24021,
   "por_kind": {
    "derived": 36756,
-   "listing": 147044,
-   "sold": 176094
+   "listing": 146546,
+   "sold": 176078
   },
   "por_fonte": {
    "cardmarket": 20355,
-   "tcgplayer": 19853
+   "tcgplayer": 19846
   },
   "falhas_coleta": 0,
-  "ultima_coleta": "2026-12-27T16:03:34+00:00",
+  "ultima_coleta": "2026-12-28T19:55:03+00:00",
   "mais_caras": [
-   {
-    "card_id": "ex13-103",
-    "nome": "Mewtwo Star",
-    "set": "ex13",
-    "valor": 9200.0,
-    "moeda": "USD"
-   },
    {
     "card_id": "ex5.5-4",
     "nome": "Mudkip",
@@ -158,8 +151,15 @@
     "card_id": "sm9-170",
     "nome": "Latias & Latios GX",
     "set": "sm9",
-    "valor": 4766.24,
+    "valor": 4919.69,
     "moeda": "USD"
+   },
+   {
+    "card_id": "ecard2-149",
+    "nome": "Lugia",
+    "set": "ecard2",
+    "valor": 3937.5,
+    "moeda": "EUR"
    }
   ]
  }
