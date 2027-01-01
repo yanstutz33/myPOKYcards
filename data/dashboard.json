@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T17:08:57+00:00",
+ "gerado_em": "2027-01-01T17:18:34+00:00",
  "catalogo": {
   "cartas": 42818,
   "sets": 570,
@@ -61,21 +61,21 @@
   ]
  },
  "precos": {
-  "linhas": 359987,
-  "cartas_com_preco": 20979,
+  "linhas": 360555,
+  "cartas_com_preco": 20980,
   "intl_alvo": 24021,
   "intl_consultadas": 24021,
   "por_kind": {
-   "derived": 36756,
-   "listing": 147207,
-   "sold": 176024
+   "derived": 36757,
+   "listing": 147779,
+   "sold": 176019
   },
   "por_fonte": {
    "cardmarket": 20355,
-   "tcgplayer": 19848
+   "tcgplayer": 19846
   },
   "falhas_coleta": 0,
-  "ultima_coleta": "2026-12-31T17:07:47+00:00",
+  "ultima_coleta": "2027-01-01T17:17:04+00:00",
   "mais_caras": [
    {
     "card_id": "ex13-103",
