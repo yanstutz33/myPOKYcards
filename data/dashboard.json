@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T17:18:34+00:00",
+ "gerado_em": "2027-01-02T16:21:58+00:00",
  "catalogo": {
   "cartas": 42818,
   "sets": 570,
@@ -61,21 +61,21 @@
   ]
  },
  "precos": {
-  "linhas": 360555,
+  "linhas": 360378,
   "cartas_com_preco": 20980,
   "intl_alvo": 24021,
   "intl_consultadas": 24021,
   "por_kind": {
    "derived": 36757,
-   "listing": 147779,
-   "sold": 176019
+   "listing": 147590,
+   "sold": 176031
   },
   "por_fonte": {
    "cardmarket": 20355,
-   "tcgplayer": 19846
+   "tcgplayer": 19851
   },
   "falhas_coleta": 0,
-  "ultima_coleta": "2027-01-01T17:17:04+00:00",
+  "ultima_coleta": "2027-01-02T16:20:58+00:00",
   "mais_caras": [
    {
     "card_id": "ex13-103",
@@ -96,6 +96,13 @@
     "nome": "Umbreon",
     "set": "ecard3",
     "valor": 7199.99,
+    "moeda": "EUR"
+   },
+   {
+    "card_id": "ecard2-149",
+    "nome": "Lugia",
+    "set": "ecard2",
+    "valor": 6725.0,
     "moeda": "EUR"
    },
    {
@@ -153,13 +160,6 @@
     "set": "sm9",
     "valor": 4919.69,
     "moeda": "USD"
-   },
-   {
-    "card_id": "ecard2-149",
-    "nome": "Lugia",
-    "set": "ecard2",
-    "valor": 3937.5,
-    "moeda": "EUR"
    }
   ]
  }
